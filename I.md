@@ -1,1 +1,0 @@
-# Introducció a PowerShell

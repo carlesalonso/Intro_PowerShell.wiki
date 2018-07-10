@@ -158,7 +158,7 @@ poder utilitzar algunes de les comandes més típiques dels entorns \*nix)
 i una altra, PowerShell ISE, que és un editor per crear i executar
 scripts, ISE vol dir (Integrated Scripting Environment).
 
-![](media/image5.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image5.png)
 
 Una característica curiosa, és que en els sistemes de 64 bits, està
 disponible la versió de 32 i la de 64 bits, sent aquesta la versió per
@@ -167,7 +167,7 @@ defecte i anomenant la versió de 32 bits com PowerShell (x86).
 El client o host de PowerShell, té un aspecte similar a la clàssica
 consola de comandes de Windows o els Shell de Linux.
 
-![](media/image6.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image6.png)
 
 PowerShell ISE (Integrated Scripting Environment) és com diu el nom, un
 entorn per desenvolupar scripts (blocs de codi) d’una forma similar als
@@ -179,7 +179,7 @@ sinó depurar el codi. És molt configurable, tant pel que respecta
 l’aspecte gràfic (temes, tipus de lletra, etc.) com també pel fet de
 permetre la instal·lació de complements per augmentar la productivitat.
 
-![](media/image7.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image7.png)
 
 PowerShell en mode administrador
 --------------------------------
@@ -196,17 +196,17 @@ Si es vol iniciar una sessió de PowerShell com administrador, cal fer
 botó dret sobre la icona o l’accés directe i triar **Obre com
 Administrador**.
 
-![](media/image8.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image8.png)
 
 També hi ha l’opció de fer un accés directe i marcar a les propietats
 avançades, que sempre s’obrirà com administrador.
 
-![](media/image9.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image9.png)
 
 Veurem com el Control d’usuari (UAC) ens demana confirmar que realment
 volem fer aquesta elevació de privilegis.
 
-![](media/image10.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image10.png)
 
 Evidentment, si es desactiva la UAC, també s’obrirà per defecte com
 administrador (si ho fem des de un compte que ho sigui) però la millor
@@ -221,7 +221,7 @@ deshabilitat).
 Es pot veure, com la sessió de PowerShell ens indica que ara s’està
 treballant amb elevació de privilegis.
 
-![](media/image11.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image11.png)
 
 La comanda de PowerShell: cmdlet
 --------------------------------
@@ -231,7 +231,7 @@ que, al principi, pot semblar molt farragós comparat bash o CMD, ja que
 utilitza una estructura verb-nom. Es poden veure els verbs que estan
 definits utilitzant el cmdlet *Get-Verb*.
 
-![](media/image12.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image12.png)
 
 La llista de verbs es caracteritza perquè no conté verbs sinònims, de
 manera que se simplifica la quantitat necessària. En un Windows 10 n’hi
@@ -277,7 +277,7 @@ Si volem veure el cmdlet d’un determinat àlies utilitzarem *Get-Alias
 &lt;alias&gt;* i si volem saber els àlies disponibles per un determinat
 cmdlet, caldrà escriure *Get-Alias –Definition &lt;cmdlet&gt; *
 
-![](media/image13.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image13.png)
 
 Un tema important pels usuaris acostumats a utilitzar CMD, és que
 l’àlies no es comporta necessàriament exactament igual que la comanda de
@@ -286,7 +286,7 @@ arxius i directoris de forma recursiva, però si ho fem a PowerShell
 intentarà mostrar el directori S i cas de no trobar-lo, mostrarà un
 error.
 
-![](media/image14.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image14.png)
 
 ![](media/image15.png)
 
@@ -294,7 +294,7 @@ A més dels àlies ja existents, es poden crear nous àlies utilitzant el
 cmdlet *New-Alias* o *Set-Alias*, que a part de crear-los, permet
 modicar àlies ja existents
 
-![](media/image16.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image16.png)
 
 Aprenent cmdlets
 ================
@@ -309,7 +309,7 @@ Exchange, podem escriure el cmdlet *Get-Command* i mostrarà tots els
 elements executables que estiguin disponibles al vostre sistema, això
 inclou cmdlets, funcions, scripts i àlies.
 
-![](media/image17.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image17.png)
 
 Es pot observar com la llista és extremadament llarga, per saber quants
 elements tenim disponibles usaríem la següent comanda: *Get-Command |
@@ -317,20 +317,20 @@ Measure-Object*. En concret, a la màquina on s’està documentant aquesta
 acció (un Windows 10 Home 32 bits), ens dóna un resultat de 1312
 elements.
 
-![](media/image18.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image18.png)
 
 Si volem mostrar únicament el nombre de cmdlets, d’àlies, etc., es pot
 aplicar un paràmetre per filtrar la sortida *(-CommandType*). En
 PowerShell, els paràmetres porten guió i a continuació l’argument
 corresponent pel paràmetre.
 
-![](media/image19.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image19.png)
 
 Si volem veure els cmdlets relacionats amb una determinada
 característica, es poden usar wildcards per filtrar les que continguin
 per exemple el terme Service al seu nom.
 
-![](media/image20.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image20.png)
 
 Utilitzant el tabulador per completar els cmdlets aporta tota una sèrie
 d’avantatges, primer de tot, evita cometre errors de sintaxi, però a
@@ -373,14 +373,14 @@ La primera forma d’accedir a l’ajuda, és introduir el cmdlet i afegir
 la informació concreta del cmdlet, mostrant la sintaxi, els àlies
 corresponents.
 
-![](media/image21.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image21.png)
 
 El cmdlet que permet consultar l’ajuda és *Get-Help*, que permet accedir
 a la documentació de les comandes, funcions i temes genèrics de
 PowerShell. Un paràmetre molt útil a l’utilitzar l’ajuda és
 **ShowWindow**, de manera, que l’ajuda es mostra en una finestra nova.
 
-![Examples.png](media/image22.png)
+![Examples.png](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image22.png)
 
 A la imatge anterior es poden veure diverses formes de consultar
 l’ajuda: sobre un cmdlet concret, sobre un cas concret d’un cmdlet,
@@ -400,7 +400,7 @@ online).
 
 Per actualitzar l’ajuda la comanda és *Update-Help*
 
-![](media/image23.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image23.png)
 
 Per poder aplicar aquesta actualització a més de tenir connexió a
 Internet, cal tenir credencials d’administrador (s’instal·laran en el
@@ -429,7 +429,7 @@ que funciona a mode d’assistent per l’execució de les comandes. Si no
 posem cap paràmetre, ens mostrarà les diverses opcions disponibles.
 Aquest assistent, està integrat a PowerShell ISE.
 
-![](media/image24.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image24.png)
 
 Amb aquest assistent, anirem omplint els camps corresponents al cmdlet
 que es vulgui executat i un cop fet, disposem de dues opcions: copiar al
@@ -456,7 +456,7 @@ resultat de la comanda és un conjunt de text on es barregen resultats
 amb text que ho acompanya. Per tant, intentar extreure informació
 concreta del resultat, implica manipular aquest text resultant.
 
-![](media/image25.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image25.png)
 
 El resultat dels cmdlet són objectes que es poden processar, de fet, el
 procés final de mostrar-les en forma de text és un mètode. Treballant
@@ -464,13 +464,13 @@ sobre els objectes, ens permetrà obtenir la informació que necessitem.
 
 Repetim la mateixa acció ara sobre PowerShell:
 
-![](media/image26.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image26.png)
 
 Aparentment, les dues sortides són molt similars, però ara anem a veure
 per exemple com podem seleccionar una propietat tant senzilla veure
 només les extensions dels arxius, amb el cmdlet *Select-Object*.
 
-![](media/image27.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image27.png)
 
 Només he de dir quina propietat vull seleccionar. Això, és molt més
 senzill que haver de processar la sortida si fos directament text (cosa
@@ -478,23 +478,23 @@ que passa per exemple amb Linux o el CMD).
 
 Així si mirem la següent concatenació:
 
-![](media/image28.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image28.png)
 
 Si només fes el primer cmdlet obtindria una llista de tots els serveis,
 tal que així:
 
-![list.png](media/image29.png)
+![list.png](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image29.png)
 
 Com resulta, que el que obtinc de la comanda no és un fragment de text,
 sinó un objecte, puc seleccionar de forma molt senzilla la informació a
 mostrar
 
-![list3.png](media/image30.png)
+![list3.png](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image30.png)
 
 I com podem saber què conté un determinat objecte (resultat d’un
 cmdlet)? Per això, tenim el cmdlet *Get-Member* o gm.
 
-![](media/image31.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image31.png)
 
 Veiem que ens mostra les propietats (columnes d’informació) i els
 mètodes (accions potencials que es poden realitzar). El TypeName indica
@@ -506,15 +506,15 @@ Un cop, en conec les propietats, es poden ordenar els objectes a partir
 de determinada propietat, tal com es pot veure a continuació, on es
 mostren els processos ordenats pel consum de CPU.
 
-![](media/image32.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image32.png)
 
 També es poden seleccionar els objectes per aconseguir una sortida tipus
 pàgina web, indicant les columnes (propietats que es volen mostrar). Amb
 –first i –last es poden restringir la llista de files a mostrar.
 
-![](media/image33.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image33.png)
 
-![](media/image34.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image34.png)
 
 També es poden filtrar utilitzant comparacions de la mateixa manera que
 les veure amb programació: –eq o –ceq (igual i igual case sensitive), lt
@@ -522,7 +522,7 @@ les veure amb programació: –eq o –ceq (igual i igual case sensitive), lt
 condicionals, que posteriorment veurem amb més detall, podem muntar
 consultes del tipus:
 
-![](media/image35.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image35.png)
 
 On bàsicament mostrem únicament els serveis que estan actualment en
 execució.
@@ -530,7 +530,7 @@ execució.
 Un altre cmdlet relacionat és *Group-Object,* que permet agrupar els
 objectes que s’obtenen en conjunts basats en una propietat.
 
-![](media/image36.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image36.png)
 
 Concatenació (Pipes)
 ====================
@@ -556,15 +556,15 @@ realitzar aquesta acció.
 A continuació veiem uns exemples molt bàsics de com mostrar ordenats per
 longitud (creixent i deicreixent).
 
-![](media/image37.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image37.png)
 
-![](media/image38.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image38.png)
 
 També es poden fer ordenacions combinades, com la següent on el criteri
 principal és l’extensió i el secundari la longitud. Com a curiositat,
 observeu com fem ús del nom de paràmetre opcional (-Property)
 
-![](media/image39.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image39.png)
 
 Altres paràmetres interessants del cmdlet *Sort-Object* són *–Unique*
 que únicament mostrar resultats diferents, és a dir, no mostra els
@@ -585,12 +585,12 @@ PowerShell comencen amb un guió. Alguns exemples: -eq, -not, -lt, -gt,
 Un exemple d’ús seria cercar en el directori actual aquells arxius que
 tinguin una mida inferior (lt) a 2000 bytes:
 
-![](media/image40.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image40.png)
 
 Un altre exemple, és si volem veure únicament aquells serveis que
 estiguin executant-se (running).
 
-![](media/image41.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image41.png)
 
 En aquest cas, cal fixar-se en el segon cmdlet, aquí utilitzem una
 selecció, filtrant aquells on el seu status sigui igual (-eq) a running.
@@ -601,7 +601,7 @@ A partir de la versió 3.0 de PowerShell podem substituir el \$\_ per
 \$PSItem. En el següent exemple, veiem com podem fer una consulta
 utilitzant un –or.
 
-![](media/image42.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image42.png)
 
 Select-Object
 -------------
@@ -615,16 +615,16 @@ el cas de PowerShell, tenim uns mètodes similars que ens permetran
 filtrar allò que volem mostrar. En aquest cas, és un paràmetre de
 *Select-Object* i fa que només es mostrin els 10 primers resultats.
 
-![](media/image43.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image43.png)
 
 De la mateixa manera, es pot fer amb Last per obtenir els darrers:
 
-![](media/image44.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image44.png)
 
 Si volem obtenir únicament una propietat, *Select-Object*, torna a ser
 el mètode més senzill:
 
-![](media/image45.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image45.png)
 
 Measure-Object
 --------------
@@ -636,18 +636,18 @@ fitxers a la carpeta Windows. Observar com la sintaxi del *dir*, és
 diferent de la comanda original, ja que recordem no és res més que un
 àlies de *Get-ChildItem*.
 
-![](media/image46.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image46.png)
 
 Es poden fer operacions utilitzant *–Sum*, *-Mininum, -Maximun* i
 *–Average*, a partir de les propietats dels objectes que se li passin al
 cmdlet. A continuació posem alguns exemples (mira d’entendre el que està
 fent cadascun dels cmdlets):
 
-![](media/image47.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image47.png)
 
-![](media/image48.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image48.png)
 
-![](media/image49.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image49.png)
 
 Group-Object
 ------------
@@ -658,12 +658,12 @@ molt útil quan es volen obtenir resultats de forma compacta. Per
 exemple, si volem saber els diferents tipus d’arxius que conté la
 carpeta documents i subcarpetes, per la seva extensió:
 
-![](media/image50.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image50.png)
 
 Com s’ha dit anteriorment, es poden fer agrupacions no només basats en
 una propietat sinó en vàries:
 
-![](media/image51.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image51.png)
 
 El paràmetre –NoElement serveix per indicar que només es mostri el
 resultat de l’operació (conjunt), sense mostrar els seus elements.
@@ -715,7 +715,7 @@ llistar. Mentre que si es vol veure en format taula, caldrà utilitzar
 automàticament en mode taula únicament ens mostrarà quatre propietats,
 mentre que en mode llista les mostrarà totes.
 
-![](media/image52.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image52.png)
 
 En el cas de *Format-Table* es pot afegir el paràmetre *–AutoSize* que
 ajusta la mida de los columnes de forma que quedin ajustades als valors
@@ -734,7 +734,7 @@ En el cas de la sortida cap fitxers, si es mira l’ajuda del cmdlet
 l’arxiu de sortida *–FilePath*, aspectes com la codificació de l’arxiu,
 si permet sobreescriure arxius ja existents, etc.
 
-![](media/image53.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image53.png)
 
 Cal recordar, que si es vol obtenir una ajuda més completa, es pot
 afegir *–Online* al *Get-Help* i mostrarà l’ajuda online dels servidors
@@ -755,7 +755,7 @@ contingut a un arxiu la redirecció doble (&gt;&gt;).
 Quan el que es vol és enviar la sortida cap la impressora per defecte,
 per exemple, per crear un arxiu PDF:
 
-![](media/image54.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image54.png)
 
 Per últim, l’opció d’enviar la sortida cap un String (*-Out-String*)
 serveix per enviar la sortida cap un string o cap un array de strings,
@@ -771,7 +771,7 @@ selecció o cerca de forma similar a com es fa amb la comanda de bash
 *grep*, utilitzant el cmdlet *Select-String*. Aquest cmdlet es veurà amb
 més detall al capítol següent.
 
-![](media/image55.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image55.png)
 
 Gestió d’arxius
 ===============
@@ -798,7 +798,7 @@ una sèrie de paràmetres que permeten filtrar el contingut de l’arxiu:
     caràcters (ASCII, UTF7, UTF8, Unicode, BigEndianUnicode, Byte,
     String, Unknown).
 
-![](media/image56.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image56.png)
 
 Escriptura d’arxius
 -------------------
@@ -844,7 +844,7 @@ indicant la línia on ha trobat aquesta coincidència. Si únicament
 interessa trobar la primera coincidència, s’ha d’afegir el paràmetre
 –*List*.
 
-![](media/image57.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image57.png)
 
 Per defecte, PowerShell no diferencia entre majúscules i minúscules. Si
 es vol que faci diferències (case sensitive) és necessari incorporar el
@@ -876,17 +876,17 @@ Per treballar amb el format XML, es disposa de dos cmdlets
 en format XML, el usuaris locals del sistema, s’agafarà l’objecte
 resultat del cmdlet *Get-LocalUsers* i s’aplica al *Export-Clixml*.
 
-![](media/image58.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image58.png)
 
 A continuació, es pot observar un fragment de l’arxiu XML creat amb la
 informació dels diferents usuaris locals del sistema.
 
-![](media/image59.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image59.png)
 
 Per llegir un arxiu XML creat amb PowerShell amb la comanda anterior,
 l’acció és tant senzilla com:
 
-![](media/image60.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image60.png)
 
 Aquest procediment d’exportar-importar, pot ser molt útil per
 intercanviar informació entre diferents sistemes o per exportar
@@ -906,7 +906,7 @@ Aquests cmdlets tenen diversos paràmetres, però un dels més importants
 
 Quan s’importa des d’un fitxer, el resultat es converteix en un objecte:
 
-![](media/image61.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image61.png)
 
 El format HTML és potser, el més adient per generar documents o informes
 des de PowerShell, ja que se li pot donar estils a l’esmentat document.
@@ -915,9 +915,9 @@ HTML, sinó que el cmdlet *ConvertTo-Html-* genera el codi HTML que
 posteriorment, amb el cmdlet *Out-File*, es guardarà a l’arxiu
 corresponent.
 
-![](media/image62.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image62.png)
 
-![](media/image63.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image63.png)
 
 De fet, hi ha tota una sèrie de cmdlets que realitzen conversió, per
 exemple, si es vol convertir el resultat en un arxiu JSON, cal fer
@@ -926,7 +926,7 @@ exemple, si es vol convertir el resultat en un arxiu JSON, cal fer
 En el cas de voler llegir un arxiu JSON, en primer lloc, caldrà llegir
 l’arxiu i a continuació utilitzar *ConvertFrom-Json*.
 
-![](media/image64.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image64.png)
 
 Gestió remota
 =============
@@ -939,12 +939,12 @@ d’escriptori requereix un ample de banda considerable i a més, molts
 servidors s’instal·len sense entorn gràfic per reduir la seva superfície
 d’atac.
 
-![](media/image65.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image65.png)
 
 PowerShell permet connectar-se remotament a una màquina directament
 (semblant a les connexions SSH del món \*nix).
 
-![](media/image66.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image66.png)
 
 El primer pas, és permetre les connexions remotes (als sistemes Windows
 10 caldrà habilitar-ho, mentre que en els servidors 2012-2016, aquesta
@@ -952,7 +952,7 @@ funció ja bé habilitada per defecte). Per fer-ho, cal habilitar el
 servei WinRM (Computer Configuration/Policies/Administrative
 Templates/Windows Components/Windows Remote Management).
 
-![](media/image67.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image67.png)
 
 PowerShell permet dos modes diferents de treballar en remot, el **un a
 un** (interactiu) on bàsicament el que fem és treballar contra el Shell
@@ -964,7 +964,7 @@ A la primera imatges hi podeu veure una connexió interactiva, és a dir,
 un cop feta la connexió i mentre no la tanquem, estem treballant a la
 màquina remota.
 
-![](media/image68.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image68.png)
 
 En aquesta segona imatge, es pot veure com amb el cmdlet
 **Invoke-Command** es llença l’execució d’una sèrie de comandes,
@@ -972,13 +972,13 @@ empaquetats mitjançant –ScriptBlock, contra tres màquines diferents. Un
 cop executat, la consola té com àmbit d’execució la màquina local on
 estem treballant.
 
-![](media/image69.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image69.png)
 
 Una funcionalitat molt interessant és el fet de poder utilitzar el
 servei HTTP per fer aquestes connexions remotes (investigueu
 WindowsPowerShellWebAccess)
 
-![PSWA.png](media/image70.png)
+![PSWA.png](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image70.png)
 
 Scripting
 =========
@@ -1043,14 +1043,14 @@ són importants: les dobles converteixen la variable al seu valor, les
 cometes simples no i per no convertir una determinada variable, usarem
 l’accent greu (\`), tal com podeu veure a la següent imatge.
 
-![](media/image71.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image71.png)
 
 Quins tipus de valors permeten les variables a PowerShell? Doncs
 bàsicament, els mateixos que permet el framework .NET. Tenim tants
 variables simples, com variables compostes, com són els array, els
 string y els hastable.
 
-![](media/image72.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image72.png)
 
 Per saber quines variables tenim definides al nostre entorn de treball,
 tenim el cmdlet **Get-Variable**. Es poden cercar utilitzant comodins:
@@ -1211,7 +1211,7 @@ directament a l’ajuda del sistema.
 Cmdlet que s’utilitza per les comparacions, funciona exactament igual
 que a la resta de llenguatges de programació.
 
-![](media/image73.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image73.png)
 
 ### Switch
 
@@ -1219,7 +1219,7 @@ que a la resta de llenguatges de programació.
 resoldre un problema lògic, per aquests casos es disposa de la
 instrucció switch.
 
-![](media/image74.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image74.png)
 
 Bucles
 ------
@@ -1237,11 +1237,11 @@ llenguatges de programació moderns.
 
 - Do-While
 
-![](media/image75.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image75.png)
 
 El mateix resultat, utilitzant *ForEach*
 
-![](media/image76.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image76.png)
 
 Ús de paràmetres
 ----------------
@@ -1261,7 +1261,7 @@ ser llençats de forma automàtica i sense intervenció de l’usuari.
 A l’exemple següent, es veu l’estructura bàsica d’un script on se li
 passen paràmetres:
 
-![](media/image77.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image77.png)
 
 Els paràmetres poden ser obligatoris (Mandatory=\$true) i se’ls pot
 definir un valor per defecte. També es poden establir paràmetres de
@@ -1276,11 +1276,11 @@ carregar prèviament, per estar disponible a la sessió. Una altra forma
 de carregar les funcions és quan s’importa un mòdul, com es veurà
 posteriorment.
 
-![](media/image78.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image78.png)
 
 Si es vol executar s’observa com es produeix un error perquè no la troba
 
-![](media/image79.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image79.png)
 
 El primer pas, és carregar aquesta funció a la sessió, per fer-ho, cal
 posar el nom del fitxer on es troba la funció amb **un punt i un espai
@@ -1288,7 +1288,7 @@ al davant**. Òbviament, cal indicar la ruta d’aquest arxiu. És clar que
 a diferència d’un script que només pot haver un a un arxiu, les funcions
 es poden escriure a un arxiu que es carregui per fer-les disponibles.
 
-![](media/image80.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image80.png)
 
 Extensibilitat: mòduls
 ======================
@@ -1300,7 +1300,7 @@ des de la primera versió, mentre que la forma recomanada a partir de la
 versió 2 són els mòduls. Aquesta extensibilitat és la que permet
 utilitzar per exemple, PowerShell amb Azure, SQLServer, etc.
 
-![](media/image81.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image81.png)
 
 A partir de la versió 3, els mòduls es carreguen dinàmicament quant es
 fa una crida amb un cmdlet determinat, tot i que hi ha l’opció de
@@ -1308,7 +1308,7 @@ carregar els mòduls de forma persistent. I si ens preguntem, d’on treien
 els mòduls, doncs bàsicament es descarreguen, bé de forma individual o
 sovint al instal·lar SDK.
 
-![](media/image82.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image82.png)
 
 Usuaris i grups locals
 ======================
@@ -1333,9 +1333,9 @@ La llista de cmdlets d’aquest mòdul és la següent:
   |Get-LocalGroupMember\   |Rename-LocalGroup\|
   |Get-LocalUser\          |Rename-LocalUser|
   |New-LocalGroup\|
-![](media/image83.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image83.png)
 
-![](media/image84.png)
+![]https://github.com/carlesalonso/Intro_PowerShell/blob/master/(media/image84.png)
 
 Seguretat en PowerShell
 =======================
@@ -1401,14 +1401,14 @@ accions.
 
 Amb *get-acl* s’obtenen els permisos sobre un directori o arxiu:
 
-![](media/image85.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image85.png)
 
 Si el que es vol és modificar un permís, s’utilitza el cmdlet *set-acl.*
 Per exemple, a continuació s’observa, com es pot canviar el permís d’una
 carpeta per donar control total a un usuari. És evident, que cal que,
 qui executi l’script, tingui permís per poder fer aquesta acció.
 
-![](media/image86.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image86.png)
 
 Gestió credencials
 ------------------
@@ -1416,19 +1416,19 @@ Gestió credencials
 El cmdlet *Get-Crendential* recull la informació de les credencials que
 es demanen a través de la clàssica finestra de Windows
 
-![](media/image87.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image87.png)
 
 Es guarda aquesta informació en un objecte del tipus PSCredentials que
 conté dos camps, usuari i contrasenya. L’usuari és de tipus string i la
 password és del tipus SecureString.
 
-![](media/image88.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image88.png)
 
 Aquesta comanda, ens permet obtenir les credencials d’un usuari per
 usar-les posteriorment en un altra comanda. De fet, es pot fer quelcom
 similar al clàssic *runas* del CMD.
 
-![](media/image89.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image89.png)
 
 WMI
 ===
@@ -1445,17 +1445,17 @@ Existeixen moltíssimes classes corresponents a WMI, de fet, amb la
 comanda *Get-WMIObject –List* llista totes les classes disponibles a
 l’equip.
 
-![](media/image90.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image90.png)
 
 
 Es pot fer un refinat a la cerca, especificant el paràmetre *–Class*, en
 aquest cas, indicant les que tenen que veure amb el processador
 (processor).
 
-![](media/image91.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image91.png)
 
 Per utilitzar la informació cal conèixer l’espai de noms i la classe
 corresponent. Per exemple, conèixer la informació del sistema operatiu
 instal·lat.
 
-![](media/image92.png)
+![](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image92.png)

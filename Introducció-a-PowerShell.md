@@ -125,7 +125,7 @@ Windows PowerShell, segueix un desenvolupament força independent i Open
 Source (llicència MIT) i que està disponible al següent repositori a
 GitHub https://github.com/PowerShell/PowerShell.
 
-![image4](media/image4.png)
+![image4](https://github.com/carlesalonso/Intro_PowerShell/blob/master/media/image4.png)
 
 Arxiu README.md del repositori de PowerShell Core
 

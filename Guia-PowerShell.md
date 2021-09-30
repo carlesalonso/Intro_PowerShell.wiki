@@ -1,10 +1,4 @@
-## UF1. NF2 Windows
-
-### MP01 Sistemes Informàtics
-
-CFGS DAM/DAW
-
-Carlos Alonso Martínez
+Autor: Carlos Alonso Martínez 2019
 
 ********************************
 
